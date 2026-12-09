@@ -12,7 +12,7 @@ Former Computer Engineering student at Cyprus International University
 I'm a self-taught AI engineer, with:
 
 - Strong focus on building real-time AI systems for real-world use  
-- Lead backend developer of [![**Gradicent LLC**](https://img.shields.io/badge/gradicent-.com-yellow)](https://www.gradicent.com)   (accounting & medical tools and solutions)  
+- Lead backend developer of ![**Gradicent LLC**](https://img.shields.io/badge/gradicent-.com-yellow) (accounting & medical tools and solutions)  
 
 I'm passionate about building tools that **amplify intelligence**, **streamline workflows**, and **solve complex problems** in fields like medicine, law, and finance.
 
