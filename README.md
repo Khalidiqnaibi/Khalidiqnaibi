@@ -56,4 +56,4 @@ I'm passionate about building tools that **amplify intelligence**, **streamline 
  
 
 ---
-[Click here to view my full CV.](https://github.com/Khalidiqnaibi/Khalidiqnaibi/blob/main/__Resume__.pdf)
+[Click here to view my full CV.](https://github.com/Khalidiqnaibi/Khalidiqnaibi/blob/main/_Resume_.pdf)
